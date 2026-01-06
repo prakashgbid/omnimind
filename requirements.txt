@@ -1,15 +1,15 @@
 # Core Dependencies
 asyncio-mqtt==0.16.2
-aiohttp==3.9.1
+aiohttp==3.13.3
 websockets==12.0
 pexpect==4.9.0
 psutil==7.0.0
 
 # LangChain Framework (Primary Orchestration Layer)
-langchain==0.1.0
+langchain==0.3.0.dev1
 langchain-openai==0.0.5
 langchain-anthropic==0.1.0
-langchain-community==0.0.20
+langchain-community==0.3.27
 langgraph==0.0.20
 
 # LLM Providers
@@ -23,10 +23,10 @@ pinecone-client==2.2.0
 sentence-transformers==2.3.1
 faiss-cpu==1.7.4
 tiktoken==0.5.2
-qdrant-client==1.7.0
+qdrant-client==1.9.0
 
 # Embeddings & Processing
-transformers==4.35.0
+transformers==4.53.0
 sentence-transformers==2.3.1
 
 # Database
@@ -38,7 +38,7 @@ fastapi==0.109.0
 uvicorn==0.27.0
 pydantic==2.5.0
 httpx==0.26.0
-requests==2.31.0
+requests==2.32.4
 
 # Monitoring & Observability
 langsmith==0.0.87
@@ -59,7 +59,7 @@ PyYAML==6.0.1
 
 # Web Scraping & Document Processing
 beautifulsoup4==4.12.3
-scrapy==2.11.0
+scrapy==2.13.4
 feedparser==6.0.10
 python-docx==1.1.0
 PyPDF2==3.0.1
@@ -69,12 +69,12 @@ openpyxl==3.1.2
 # Development Tools
 pytest==7.4.3
 pytest-asyncio==0.21.1
-black==23.11.0
+black==24.3.0
 flake8==6.1.0
 autopep8==2.0.4
 
 # Optional: For advanced features
 numpy==1.24.3
 pandas==2.1.3
-scikit-learn==1.3.2
+scikit-learn==1.5.0
 matplotlib==3.8.2
